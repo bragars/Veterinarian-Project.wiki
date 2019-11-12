@@ -6,6 +6,16 @@ Para implementarmos um sistema que possua as operações [CRUD](https://www.code
 
 ## Entidades
 
+### Animal
+* to/do
+* to/do
+* to/do
+
+### Pessoa
+* to/do
+* to/do
+* to/do
+
 ### Sala
 * to/do
 * to/do
@@ -27,16 +37,6 @@ Para implementarmos um sistema que possua as operações [CRUD](https://www.code
 * to/do
 
 ### Projeto
-* to/do
-* to/do
-* to/do
-
-### Animal
-* to/do
-* to/do
-* to/do
-
-### Pessoa
 * to/do
 * to/do
 * to/do
